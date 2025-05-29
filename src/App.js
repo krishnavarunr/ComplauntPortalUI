@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import {BrowserRouter, Route, Routes} from "react-router-dom";
+import Login from "./Login.js";
+import User from "./User.js";
+import Manager from "./Manager.js";
+import Complaint from "./Complaint.js";
+import Signup from './Signup.js';
+function App(){return(
+  <BrowserRouter>
+    <Routes>
+      <Route path = "/" element={<Login />} />
+      <Route path = "/user" element={<User />} />
+      <Route path = "/manager" element={<Manager />} />
+      <Route path = "/complaint" element={<Complaint />} />
+      <Route path = "/signup" element={<Signup />} />
+    </Routes>
+  </BrowserRouter>
+);
 }
-
 export default App;
